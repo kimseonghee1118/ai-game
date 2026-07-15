@@ -1,25 +1,17 @@
-# 🎈 Blank app template
+# 📚 중학생 영단어 게임
 
-A simple Streamlit app template for you to modify!
+중학생 수준의 영어 단어 뜻 맞히기 게임입니다. 뜻을 고르면 점수를 얻고, 8문제를 풀면 게임이 끝납니다.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+### 실행 방법
 
-### How to run it on your own machine
+1. 의존성 설치
 
-Prerequisite: install `uv` if you don't already have it.
-
-```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
-```
-
-1. Sync the dependencies
-
-   ```
-   $ uv sync
+   ```bash
+   uv sync
    ```
 
-2. Run the app
+2. 앱 실행
 
-   ```
-   $ uv run streamlit run streamlit_app.py
+   ```bash
+   uv run streamlit run streamlit_app.py
    ```
